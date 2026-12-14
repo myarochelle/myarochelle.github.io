@@ -1,0 +1,41 @@
+body {
+    background-color: #faf7f0;
+    font-family: Arial, sans-serif;
+    color: #51473f;
+    margin: 20px;
+}
+
+header {
+    background-color: #84966c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #526442;
+}
+
+section {
+    margin: 20px 0;
+    padding: 15px;
+}
+
+.about {
+    background-color: #f6e2e5;
+}
+
+a {
+    color: #526442;
+}
+
+img {
+    width: 250px;
+    max-width: 100%;
+}
+
+footer {
+    background-color: #f6e2e5;
+    text-align: center;
+    padding: 10px;
+}
